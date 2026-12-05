@@ -29,3 +29,5 @@ jobs:
           node --input-type=module --check < guest.js
       - name: Static security and boot smoke checks
         run: node tests/mms-smoke.mjs
+      - name: Separate MMS navigation and Postflow URL properties
+        run: node tests/mms-service-worker-isolation.cjs
